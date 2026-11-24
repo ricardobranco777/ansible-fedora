@@ -115,6 +115,7 @@
       - rubygems
       - ruby-devel
       - ruff
+      - rustfmt
       - rustup
       - screen
       - setools-console
