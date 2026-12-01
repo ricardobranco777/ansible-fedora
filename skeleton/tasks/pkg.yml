@@ -66,6 +66,7 @@
       - libbsd-devel
       - libcap-ng-utils
       - libcgroup-tools
+      - libnet-devel
       - libseccomp-devel
       - liburing-devel
       - libva-utils
@@ -99,6 +100,7 @@
       - perltidy
       - pigz
       - podman
+      - protobuf-compiler
       - openssl
       - procinfo
       - python3-devel
