@@ -100,7 +100,8 @@
       - perltidy
       - pigz
       - podman
-      - protobuf-compiler
+      - protobuf3-c-compiler
+      - protobuf3-c-devel
       - openssl
       - procinfo
       - python3-devel
