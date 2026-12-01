@@ -102,6 +102,7 @@
       - podman
       - protobuf3-c-compiler
       - protobuf3-c-devel
+      - protobuf3-devel
       - openssl
       - procinfo
       - python3-devel
