@@ -189,6 +189,7 @@
       - gamemode
       - gutenprint
       - gutenprint-cups
+      - gvfs
       - hplip
       - libppd
       - malcontent
